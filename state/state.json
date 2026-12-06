@@ -1,13 +1,13 @@
 {
   "telegram_offset": 355469213,
   "current_week": [
-    "2026-10-19-mon",
-    "2026-10-19-tue",
-    "2026-10-19-wed",
-    "2026-10-19-thu",
-    "2026-10-19-fri",
-    "2026-10-19-sat",
-    "2026-10-19-sun"
+    "2026-12-07-mon",
+    "2026-12-07-tue",
+    "2026-12-07-wed",
+    "2026-12-07-thu",
+    "2026-12-07-fri",
+    "2026-12-07-sat",
+    "2026-12-07-sun"
   ],
   "posts": {
     "2026-09-28-sun": {
@@ -471,6 +471,382 @@
       "reminded": true,
       "failures": 0,
       "kind": "poster"
+    },
+    "2026-12-07-mon": {
+      "id": "2026-12-07-mon",
+      "day": "Mon",
+      "date": "2026-12-07",
+      "slot": {
+        "day": "Mon",
+        "series": "Myth Buster",
+        "format": "you_think",
+        "time": "19:30",
+        "reel": true
+      },
+      "meta": {
+        "series": "Myth Buster",
+        "number": 2
+      },
+      "scheduled_at": "2026-12-07T19:30:00+05:30",
+      "content": {
+        "format": "reel",
+        "topic": "Winter rodent entry through gaps",
+        "hook": "Think rats can't enter closed homes?",
+        "lines": [
+          "Chali kaalam lo doors anni close chesthe, rats lopaliki raavu anukuntunnara?",
+          "Actually, winter lo rodents warmth kosam deliberately mana homes and commercial kitchens loki vachhestayi.",
+          "Vatiki open doors avasaram ledu, drain pipes and utility ducts nunchi easy ga climb chestayi.",
+          "Just oka small coin-sized gap unna chalu, full grown rat kuda lopaliki dooripothundi.",
+          "Traps pettadam kanna, AC vents and pipe entry points seal cheyadam chaala important.",
+          "Meeku winter rodent troubles unte, HyZone ki DM cheyandi or call us."
+        ],
+        "caption": "\"drain pipes are basically our personal lifts\"\n\nEvery December, rodents in Hyderabad look for warm indoor spots like false ceilings, pantry corners, and kitchen cabinets to beat the chill. Keeping your doors and windows shut helps, but it won't stop them completely. Rats are excellent climbers and can squeeze through openings as small as a coin.\n\nSetting random traps only catches the wanderers without solving how they got inside. Long-term rodent control requires finding entry points along plumbing lines and sealing them properly.\n\nHearing noises in your ceiling or kitchen cupboards? Call HyZone at [PHONE] or drop us a DM for a thorough inspection. 🐀\n\n#HyZone #PestControlHyderabad #RodentControl #HyderabadHomes #HyderabadKitchens #WinterPestControl #HyderabadRestaurants",
+        "bubbles": [
+          {
+            "line": 3,
+            "pest": "rat",
+            "text": "drain pipes are basically our personal lifts"
+          },
+          {
+            "line": 4,
+            "pest": "rat",
+            "text": "if my head fits, i'm coming in lol"
+          }
+        ]
+      },
+      "image": null,
+      "image_pushed": false,
+      "rev": 0,
+      "status": "awaiting_video",
+      "tg_ids": [
+        51
+      ],
+      "reminded": false,
+      "failures": 0,
+      "kind": "reel",
+      "video": null,
+      "original": null,
+      "plan": null,
+      "early_reminded": false
+    },
+    "2026-12-07-tue": {
+      "id": "2026-12-07-tue",
+      "day": "Tue",
+      "date": "2026-12-08",
+      "slot": {
+        "day": "Tue",
+        "series": "Did You Know",
+        "format": "big_number",
+        "time": "19:30"
+      },
+      "meta": {
+        "series": "Did You Know",
+        "number": 2
+      },
+      "scheduled_at": "2026-12-08T19:30:00+05:30",
+      "content": {
+        "format": "big_number",
+        "caption": "\"i came in your suitcase from that holiday. thanks for the ride.\"\n\nDecember brings weddings, winter getaways, and hotel stays. But while you unpack your woollens, a tiny hitchhiker often settles straight into your headboard.\n\nA single female bed bug can produce up to 500 eggs across her life. Because they wedge deep inside mattress piping, curtain folds, and wooden crevices, supermarket surface sprays will never reach where it matters.\n\nIf you notice faint dark specks along your mattress seams or wake up with itchy bumps, don't waste time on DIY guesswork. HyZone has handled Hyderabad's toughest infestations since 1999.\n\nCall us at [PHONE] to book a discreet inspection today. 🧳🛏️\n\n#HyZone #PestControlHyderabad #BedBugControl #HyderabadHomes #HyderabadLiving #SuchitraPestControl #CleanLiving",
+        "topic": "Bed bug lifetime egg production",
+        "number": "500",
+        "line": "eggs laid by a single female bed bug in her lifetime",
+        "takeaway": "One hitchhiker from winter travel multiplies quickly. Inspect mattress seams and luggage early."
+      },
+      "image": "posts/2026-12-07/2026-12-07-tue-v1.jpg",
+      "image_pushed": false,
+      "rev": 1,
+      "status": "pending",
+      "tg_ids": [
+        52
+      ],
+      "reminded": false,
+      "failures": 0,
+      "kind": "poster"
+    },
+    "2026-12-07-wed": {
+      "id": "2026-12-07-wed",
+      "day": "Wed",
+      "date": "2026-12-09",
+      "slot": {
+        "day": "Wed",
+        "series": "Prevention Tip",
+        "format": "chat",
+        "mode": "pest",
+        "time": "19:30",
+        "reel": true
+      },
+      "meta": {
+        "series": "Prevention Tip",
+        "number": 2
+      },
+      "scheduled_at": "2026-12-09T19:30:00+05:30",
+      "content": {
+        "format": "reel",
+        "topic": "Cardboard boxes attract winter cockroaches",
+        "hook": "Throw out these boxes today!",
+        "lines": [
+          "Kitchen lo leda storeroom lo empty cardboard boxes pile chesthunnara?",
+          "December chali ki, cardboard boxes cockroaches ki warmest hiding spot.",
+          "Daanilo unna tiny corrugated gaps lo eggs pedathayi, and the box glue is their food.",
+          "Groceries vachina ventane, boxes bayata padesi items ni sealed plastic containers lo shift cheyandi.",
+          "Already cabinet corners lo cockroaches kanipisthunte, HyZone ki call leda DM cheyandi."
+        ],
+        "caption": "\"free insulation in winter lol\"\n\nCardboard delivery boxes might look harmless in your storeroom or pantry, but during Hyderabad's winter chill, cockroaches treat them like luxury accommodation.\n\nCorrugated cardboard traps ambient heat, making it an ideal nesting zone. Even worse, the starch-based glue used to hold the cardboard layers together is an easy midnight snack for them. They hide, feed, and lay eggs right inside those narrow flutes.\n\nUnpack your provisions right away, discard the boxes outside, and use sealed plastic bins instead.\n\nSeeing roaches around your kitchen cabinets already? Call HyZone at [PHONE] or drop us a DM. 📦🪳\n\n#HyZone #PestControlHyderabad #KitchenHygiene #CockroachControl #HyderabadHomes #Suchitra",
+        "bubbles": [
+          {
+            "line": 2,
+            "pest": "cockroach",
+            "text": "free insulation in winter lol"
+          },
+          {
+            "line": 3,
+            "pest": "cockroach",
+            "text": "the box glue is 10/10 delicious"
+          }
+        ]
+      },
+      "image": null,
+      "image_pushed": false,
+      "rev": 0,
+      "status": "awaiting_video",
+      "tg_ids": [
+        53
+      ],
+      "reminded": false,
+      "failures": 0,
+      "kind": "reel",
+      "video": null,
+      "original": null,
+      "plan": null,
+      "early_reminded": false
+    },
+    "2026-12-07-thu": {
+      "id": "2026-12-07-thu",
+      "day": "Thu",
+      "date": "2026-12-10",
+      "slot": {
+        "day": "Thu",
+        "series": "Spot the Signs",
+        "format": "hotspots",
+        "time": "19:30"
+      },
+      "meta": {
+        "series": "Spot the Signs",
+        "number": 2
+      },
+      "scheduled_at": "2026-12-10T19:30:00+05:30",
+      "content": {
+        "format": "hotspots",
+        "caption": "\"washed the bedsheets on hot? cute. i live behind your switchboard anyway.\"\n\nMost people assume bed bugs stay glued to mattresses. In reality, their paper-thin bodies slip easily into narrow crevices anywhere near where you sleep. Headboard screw holes, electrical faceplates, and wardrobe joints make ideal hideouts. Washing your bedding cleans the surface, but it leaves these harbourages untouched.\n\nA thorough inspection uncovers the nests that store-bought remedies miss. HyZone has been protecting Hyderabad homes and hotels since 1999 with reliable, precise methods.\n\nSpotting unexplained itchy bites or small dark specks around your room? Call us at [PHONE] for an expert check. 🛏️🔍\n\n#HyZone #PestControlHyderabad #BedBugsHyderabad #HyderabadHomes #PestControlServices #Suchitra",
+        "topic": "Bed bug bedroom hiding spots",
+        "headline": "Where bed bugs actually hide",
+        "headline_accent": "beyond the mattress",
+        "room": "bedroom",
+        "spots": [
+          {
+            "title": "Deep inside seams.",
+            "detail": "Along piping and screw joints.",
+            "x": 440,
+            "y": 305
+          },
+          {
+            "title": "Behind the plate.",
+            "detail": "Tiny gaps hide nesting bugs.",
+            "x": 470,
+            "y": 170
+          },
+          {
+            "title": "Corner panel joints.",
+            "detail": "Dark, undisturbed wood seams.",
+            "x": 725,
+            "y": 320
+          }
+        ]
+      },
+      "image": "posts/2026-12-07/2026-12-07-thu-v1.jpg",
+      "image_pushed": false,
+      "rev": 1,
+      "status": "pending",
+      "tg_ids": [
+        54
+      ],
+      "reminded": false,
+      "failures": 0,
+      "kind": "poster"
+    },
+    "2026-12-07-fri": {
+      "id": "2026-12-07-fri",
+      "day": "Fri",
+      "date": "2026-12-11",
+      "slot": {
+        "day": "Fri",
+        "series": "Our Story",
+        "format": "chat",
+        "mode": "group",
+        "time": "19:30",
+        "reel": true
+      },
+      "meta": {
+        "series": "Our Story",
+        "number": 2
+      },
+      "scheduled_at": "2026-12-11T19:30:00+05:30",
+      "content": {
+        "format": "reel",
+        "topic": "One-time spray vs regular routine",
+        "hook": "Why One-Time Pest Spray Fails",
+        "lines": [
+          "Oka sari spray kottagane pests motham poyayi ani chala mandi anukuntaru.",
+          "Kani normal surface sprays clear only the pests you can see outside.",
+          "Deep cracks lo unna migilina pests calmly wait chesi, effect taggaka malli bayataki vastayi.",
+          "Since 1999, over 25 years ga memu nerchukunna main point ide—pest management is a habit, not a one-time magic.",
+          "HyZone ante Hygienic Zone—we inspect the hidden spots so pests don't stand a chance.",
+          "Mee home leda restaurant kitchen safe ga undali ante, HyZone ki call leda DM cheyandi."
+        ],
+        "caption": "\"those were just the scouts\"\n\nA quick spray might clear your kitchen counter today, but what about the pests tucked away deep inside wall cracks and warm motor vents? \n\nSince 1999, our family business has helped Hyderabad homes, restaurants, and cafés understand that pest protection is a continuous habit, not a one-time event. HyZone stands for Hygienic Zone: A Legacy Renewed with sharper methods that target root causes and break the cycle.\n\nKeep your kitchen genuinely protected. Call HyZone at [PHONE] or drop us a DM to schedule your inspection. 🛡️\n\n#HyZone #PestControlHyderabad #HygieneFirst #HyderabadFoodies #RestaurantHygiene #HyderabadHomes #KitchenHygiene",
+        "bubbles": [
+          {
+            "line": 2,
+            "pest": "cockroach",
+            "text": "lol those were just the scouts"
+          },
+          {
+            "line": 3,
+            "pest": "cockroach",
+            "text": "we'll just wait here till the smell fades"
+          }
+        ]
+      },
+      "image": null,
+      "image_pushed": false,
+      "rev": 0,
+      "status": "awaiting_video",
+      "tg_ids": [
+        55
+      ],
+      "reminded": false,
+      "failures": 0,
+      "kind": "reel",
+      "video": null,
+      "original": null,
+      "plan": null,
+      "early_reminded": false
+    },
+    "2026-12-07-sat": {
+      "id": "2026-12-07-sat",
+      "day": "Sat",
+      "date": "2026-12-12",
+      "slot": {
+        "day": "Sat",
+        "series": "Know Your Enemy",
+        "format": "profile_card",
+        "time": "11:00"
+      },
+      "meta": {
+        "series": "Know Your Enemy",
+        "number": 2
+      },
+      "scheduled_at": "2026-12-12T11:00:00+05:30",
+      "content": {
+        "format": "profile_card",
+        "caption": "\"cute wire you have there. needs trimming anyway.\"\n\nEver wondered why rats chew through plastic pipes, wooden drawers, and electrical cables? They are not looking for a snack. A rat's front teeth grow continuously throughout its life—up to 12 centimetres every year. If they do not constantly gnaw on hard surfaces to file them down, their teeth grow too long for them to eat.\n\nThat means your winter store room is basically an all-you-can-chew salon.\n\nProtect your kitchen wiring and dry stores before the damage starts. HyZone has been protecting Hyderabad homes and commercial kitchens since 1999 with targeted inspections and sharp methods. Give us a call at [PHONE] to keep your premises secure. 🐀🔧\n\n#HyZone #PestControlHyderabad #RodentControl #CommercialKitchen #HyderabadLiving #KitchenHygiene",
+        "topic": "Rats gnaw to file teeth",
+        "pest_name": "The Roof Rat",
+        "tagline": "CHEWS WIRES AND PIPES",
+        "icon": "rat",
+        "rows": [
+          {
+            "label": "HIDEOUT",
+            "value": "False ceilings and store rooms"
+          },
+          {
+            "label": "SUPERPOWER",
+            "value": "Teeth that never stop growing"
+          },
+          {
+            "label": "DIET",
+            "value": "Grains, cables, and PVC pipes"
+          },
+          {
+            "label": "WEAKNESS",
+            "value": "A sealed kitchen and HyZone"
+          }
+        ]
+      },
+      "image": "posts/2026-12-07/2026-12-07-sat-v1.jpg",
+      "image_pushed": false,
+      "rev": 1,
+      "status": "pending",
+      "tg_ids": [
+        56
+      ],
+      "reminded": false,
+      "failures": 0,
+      "kind": "poster"
+    },
+    "2026-12-07-sun": {
+      "id": "2026-12-07-sun",
+      "day": "Sun",
+      "date": "2026-12-13",
+      "slot": {
+        "day": "Sun",
+        "series": "Ask HyZone",
+        "format": "chat",
+        "mode": "ask",
+        "time": "11:00"
+      },
+      "meta": {
+        "series": "Ask HyZone",
+        "number": 3
+      },
+      "scheduled_at": "2026-12-13T11:00:00+05:30",
+      "content": {
+        "format": "chat",
+        "caption": "Emptying every single dabba, plate, and spice jar just for pest control? That used to be everyone's Sunday nightmare.\n\nGood news: modern methods have changed. With targeted gel baiting, tiny odorless dots are placed exactly where cockroaches hide, like cabinet hinges and quiet seams. There is no need to empty your entire pantry or pack up your kitchen. Your technician will inspect first and advise if any specific area needs clearing.\n\nGot a question about keeping your home pest-free? Drop it in our DMs.\n\nCall HyZone at [PHONE] for clean, fuss-free service across north Hyderabad. Protecting Hyderabad homes since 1999.\n\n#HyZone #PestControlHyderabad #KitchenHygiene #HyderabadHomes #CockroachControl #AskHyZone",
+        "topic": "Gel baiting avoids emptying cabinets",
+        "mode": "ask",
+        "headline": "Your question this week.",
+        "headline_accent": "We text back.",
+        "contact_name": "HyZone",
+        "contact_status": "pest control · Hyderabad",
+        "icon": "hyzone",
+        "messages": [
+          {
+            "from": "me",
+            "text": "Do I need to empty all kitchen cabinets before you come?"
+          },
+          {
+            "from": "them",
+            "text": "Not anymore! Modern gel baiting targets tiny cracks and hinges."
+          },
+          {
+            "from": "them",
+            "text": "No shifting groceries or packing away dozens of spice boxes."
+          },
+          {
+            "from": "them",
+            "text": "Your technician will advise if any specific spot needs access."
+          },
+          {
+            "from": "me",
+            "text": "That saves my entire Sunday. Booking right now!"
+          }
+        ],
+        "fact_label": "THE ANSWER",
+        "fact_text": "Modern gel baiting needs no cabinet clearing.",
+        "action_label": "YOUR TURN",
+        "action_text": "DM a question. We answer every Sunday"
+      },
+      "image": "posts/2026-12-07/2026-12-07-sun-v1.jpg",
+      "image_pushed": false,
+      "rev": 1,
+      "status": "pending",
+      "tg_ids": [
+        57
+      ],
+      "reminded": false,
+      "failures": 0,
+      "kind": "poster"
     }
   },
   "topics_used": [
@@ -481,17 +857,24 @@
     "Mosquito breeding in indoor plant water",
     "Cockroaches inside kitchen appliances",
     "Routine kitchen audits prevent pests",
-    "Avoid mopping edges after treatment"
+    "Avoid mopping edges after treatment",
+    "Winter rodent entry through gaps",
+    "Bed bug lifetime egg production",
+    "Cardboard boxes attract winter cockroaches",
+    "Bed bug bedroom hiding spots",
+    "One-time spray vs regular routine",
+    "Rats gnaw to file teeth",
+    "Gel baiting avoids emptying cabinets"
   ],
   "questions": [],
   "counters": {
-    "Ask HyZone": 2,
-    "Did You Know": 1,
-    "Myth Buster": 1,
-    "Spot the Signs": 1,
-    "Prevention Tip": 1,
-    "Know Your Enemy": 1,
-    "Our Story": 1
+    "Ask HyZone": 3,
+    "Did You Know": 2,
+    "Myth Buster": 2,
+    "Spot the Signs": 2,
+    "Prevention Tip": 2,
+    "Know Your Enemy": 2,
+    "Our Story": 2
   },
   "last_error": "",
   "token_refreshed_at": "",
