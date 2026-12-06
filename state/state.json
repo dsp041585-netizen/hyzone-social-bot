@@ -515,7 +515,7 @@
         ]
       },
       "image": null,
-      "image_pushed": false,
+      "image_pushed": true,
       "rev": 0,
       "status": "awaiting_video",
       "tg_ids": [
@@ -553,7 +553,7 @@
         "takeaway": "One hitchhiker from winter travel multiplies quickly. Inspect mattress seams and luggage early."
       },
       "image": "posts/2026-12-07/2026-12-07-tue-v1.jpg",
-      "image_pushed": false,
+      "image_pushed": true,
       "rev": 1,
       "status": "pending",
       "tg_ids": [
@@ -606,7 +606,7 @@
         ]
       },
       "image": null,
-      "image_pushed": false,
+      "image_pushed": true,
       "rev": 0,
       "status": "awaiting_video",
       "tg_ids": [
@@ -664,7 +664,7 @@
         ]
       },
       "image": "posts/2026-12-07/2026-12-07-thu-v1.jpg",
-      "image_pushed": false,
+      "image_pushed": true,
       "rev": 1,
       "status": "pending",
       "tg_ids": [
@@ -718,7 +718,7 @@
         ]
       },
       "image": null,
-      "image_pushed": false,
+      "image_pushed": true,
       "rev": 0,
       "status": "awaiting_video",
       "tg_ids": [
@@ -774,7 +774,7 @@
         ]
       },
       "image": "posts/2026-12-07/2026-12-07-sat-v1.jpg",
-      "image_pushed": false,
+      "image_pushed": true,
       "rev": 1,
       "status": "pending",
       "tg_ids": [
@@ -838,7 +838,7 @@
         "action_text": "DM a question. We answer every Sunday"
       },
       "image": "posts/2026-12-07/2026-12-07-sun-v1.jpg",
-      "image_pushed": false,
+      "image_pushed": true,
       "rev": 1,
       "status": "pending",
       "tg_ids": [
