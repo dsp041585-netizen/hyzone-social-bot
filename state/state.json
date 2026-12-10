@@ -670,7 +670,7 @@
       "tg_ids": [
         54
       ],
-      "reminded": false,
+      "reminded": true,
       "failures": 0,
       "kind": "poster"
     },
